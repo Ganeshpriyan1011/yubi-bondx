@@ -1,0 +1,6 @@
+fastapi==0.165.1
+httpx2==2.17.1
+numpy==2.5.5
+pydantic==2.14.4
+scipy==1.18.1
+uvicorn==0.55.0

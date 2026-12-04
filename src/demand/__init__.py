@@ -1,0 +1,1 @@
+"""Independent economic demand analytics."""

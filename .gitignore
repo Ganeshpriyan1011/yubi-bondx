@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Benchmark outputs
+.benchmarks/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Coverage reports
+.coverage
+htmlcov/

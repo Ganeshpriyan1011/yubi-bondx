@@ -1,0 +1,11 @@
+-r requirements-runtime.lock.txt
+colorama==0.4.6
+coverage==7.18.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+py-cpuinfo2==10.1.1
+Pygments==2.21.0
+pytest==9.2.0
+pytest-benchmark==5.3.1
+pytest-cov==7.1.0
